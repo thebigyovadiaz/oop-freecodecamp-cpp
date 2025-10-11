@@ -39,3 +39,7 @@
 
 # debug information files
 *.dwo
+.vscode
+vscode
+DS_Store
+*.DS_Store
