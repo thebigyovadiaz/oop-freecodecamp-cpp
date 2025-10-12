@@ -1,2 +1,2 @@
-# opp-freecodecamp-cpp
-Learning OPP with CPP and FreeCodeCamp
+# Object Oriented Programming - C++
+Learning OOP on C++ with FreeCodeCamp Course
