@@ -43,6 +43,10 @@ public:
         else
             cout << Name << ", sorry NOT promotion for you." << endl;
     }
+
+    virtual void Work() {
+        cout << GetName() << " is checking email, task backlog, performing tasks..." << endl;
+    }
 };
 
 class Developer : public Employee {
@@ -56,6 +60,10 @@ public:
 
     void FixBug() {
         cout << GetName() << " fixed bug using " << FavProgrammingLanguage << endl;
+    }
+
+    void Work() {
+        cout << GetName() << " is writing code on " << FavProgrammingLanguage << endl;
     }
 };
 
@@ -71,6 +79,10 @@ public:
     void PrepareLesson() {
         cout << GetName() << " is preparing " << Subject << " lesson" << endl;
     }
+
+    void Work() {
+        cout << GetName() << " is teaching " << Subject << endl;
+    }
 };
 
 int main() {
@@ -82,7 +94,7 @@ int main() {
 
     Developer dev = Developer("Jake Mustang", "Amazon Inc.", 39, "C++");
     dev.SetName("Prince Royce");
-	dev.IntroduceYourself();
+    dev.IntroduceYourself();
     dev.FixBug();
     dev.AskForPromotion();
 
@@ -94,6 +106,13 @@ int main() {
     teacher.AskForPromotion();
 
     cout << endl;
+
+	// Polymorphism: common used when parent class reference is used to refer to a child class object
+    Employee* d = &dev;
+    Employee* t = &teacher;
+
+    d->Work();
+    t->Work();
 
     return EXIT_SUCCESS;
 }
