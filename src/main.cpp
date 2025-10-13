@@ -3,15 +3,39 @@
 using namespace std;
 
 class Employee {
-	public:
+	private:
 		string Name;
 		string Company;
 		int Age;
-
+	public:
 		Employee(string aName, string aCompany, int aAge) {
 			Name = aName;
 			Company = aCompany;
 			Age = aAge;
+		}
+
+		void SetName(string name) {
+			Name = name;
+		}
+
+		string GetName() {
+			return Name;
+		}
+
+		void SetCompany(string company) {
+			Company = company;
+		}
+
+		string GetCompany() {
+			return Company;
+		}
+
+		void SetAge(int age) {
+			Age = age;
+		}
+
+		int GetAge() {
+			return Age;
 		}
 
 		void IntroduceYourself() {
